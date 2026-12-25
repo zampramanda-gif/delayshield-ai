@@ -1,27 +1,17 @@
-# delayshield-ai# DelayShield AI: Flight Delay Prediction ✈️ ff
+# TripPulse AI: Analisis Sentimen Ulasan Destinasi Wisata dan Hotel Menggunakan LSTM dan IndoBERT
 
-Proyek tugas akhir untuk memprediksi potensi keterlambatan penerbangan menggunakan **Multilayer Perceptron (MLP)** dan **Random Forest** berdasarkan data historis penerbangan.
+## a. Deskripsi Proyek
 
-## 📌 Deskripsi Proyek
-DelayShield AI bertujuan membantu penumpang dan penyedia layanan perjalanan mengantisipasi risiko keterlambatan jadwal penerbangan berdasarkan pola maskapai, rute, jarak tempuh, dan waktu keberangkatan.
+Proyek ini merupakan aplikasi AI berbasis web yang dibuat untuk mengklasifikasikan sentimen ulasan wisatawan terhadap destinasi wisata dan hotel (*Positif*, *Netral*, atau *Negatif*) berdasarkan teks ulasan pengguna.
 
-📊 Dataset
-- **Tipe Data:** Tabular (CSV)
-- **Sumber:** [Kaggle - Airline Delay and Cancellation Data](https://www.kaggle.com/datasets/yuanyuwendymu/airline-delay-and-cancellation-data-2009-2018)
+* **Tujuan:** Membandingkan performa model *Long Short-Term Memory (LSTM)* dan *IndoBERT* (atau *Bi-LSTM / Transformer*) pada data teks ulasan serta menyajikannya dalam antarmuka web interaktif berbasis Streamlit.
+* **Sumber Dataset:** [Trip Advisor Hotel Reviews - Kaggle](https://www.kaggle.com/datasets/andrewmvd/trip-advisor-hotel-reviews)
+  * Total data: 20.491 baris ulasan (`tripadvisor_hotel_reviews.csv`)
+  * Pembagian data: 80% Data latih dan 20% Data uji *(sesuaikan jika nanti kamu ubah rasionya)*
 
-## 🛠️ Teknologi yang Digunakan
-- Python 3.x
-- Pandas & NumPy (Data Preprocessing)
-- Scikit-Learn (Random Forest, Evaluasi, & Split Data)
-- TensorFlow / Keras (Multilayer Perceptron)
-- Streamlit (Opsional untuk Web App)
+## b. Langkah-langkah Instalasi
 
-## 📂 Struktur Repositori
-```text
-delayshield-ai/
-├── data/               # Dataset mentah & hasil preprocessing (tidak di-upload jika >100MB)
-├── notebooks/          # Jupyter Notebook untuk EDA & training model
-├── src/                # Script Python untuk preprocessing & prediksi
-├── requirements.txt    # Daftar library yang dibutuhkan
-├── .gitignore          # File yang diabaikan Git
-└── README.md           # Dokumentasi proyek
+1. Clone repositori ini:
+   ```bash
+   git clone [https://github.com/USERNAME_KAMU/trippulse-ai.git](https://github.com/USERNAME_KAMU/trippulse-ai.git)
+   cd trippulse-ai
